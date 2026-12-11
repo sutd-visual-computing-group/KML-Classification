@@ -3,7 +3,7 @@
 Official PyTorch implementation of **Kernel ModuLation (KML)** and our task-level transference analysis from the NeurIPS 2021 paper:
 
 > **Revisit Multimodal Meta-Learning through the Lens of Multi-Task Learning**  
-> Milad Abdollahzadeh, Touba Malekzadeh, Ngai-Man (Man) Cheung  
+> [Milad Abdollahzadeh](https://scholar.google.com/citations?user=SYDsMNAAAAAJ&hl=en), [Touba Malekzadeh](https://scholar.google.com/citations?user=DgnZKiQAAAAJ&hl=en), [Ngai-Man (Man) Cheung](https://scholar.google.com/citations?user=vJQArFkAAAAJ&hl=en)  
 > *Advances in Neural Information Processing Systems (NeurIPS), 2021*  
 > [[Paper (NeurIPS)]](https://proceedings.neurips.cc/paper/2021/hash/7b3403f79b478699224bb449509694cf-Abstract.html) | [[arXiv]](https://arxiv.org/abs/2110.14202) | [[Project Page]](https://miladabd.github.io/KML/)
 
