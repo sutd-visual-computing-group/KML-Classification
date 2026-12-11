@@ -14,8 +14,15 @@ Multimodal meta-learning extends few-shot learning to heterogeneous task distrib
 In this work, we study multimodal meta-learning from a **multi-task learning (MTL)** perspective:
 
 1. **Quantifying Cross-Task Knowledge Transfer & Learning Dynamics:** Adapting the notion of *transference* from MTL to episodic meta-training, we measure the micro-level loss ratio ($LR_{i \rightarrow j}$) on an unseen meta-test task $\mathcal{T}_j$ before and after a gradient update on a meta-train source task $\mathcal{T}_i$. Tracking this metric across training reveals how constructive ($LR < 1$) and destructive ($LR > 1$) transfer evolve over time—including how tasks from simpler modes (such as Omniglot) can act as regularizers that prevent overfitting on harder domains (such as FC100) in later training stages.
+<img width="958" height="672" alt="Screenshot 2026-12-11 at 10 06 12 PM" src="https://github.com/user-attachments/assets/7646784b-c0b8-4417-82f2-47816e26b29b" />
+
 2. **Rethinking Feature-Wise Modulation (FiLM):** We show that applying channel-wise FiLM scaling and shifting in convolutional layers is mathematically equivalent to scaling an entire shared base kernel $\mathbf{W}_i$ by a single scalar ($\hat{\mathbf{W}}_i = \eta_i \mathbf{W}_i$). Because tasks from distinct modes are tightly coupled to the same base weights with limited degrees of freedom, they compete for model capacity and induce negative transfer.
+<img width="951" height="441" alt="Screenshot 2026-12-11 at 10 07 31 PM" src="https://github.com/user-attachments/assets/b9ef5a4b-ac6c-49cc-b144-a4de5b26331c" />
+
+
 3. **Kernel ModuLation (KML):** Inspired by hard parameter sharing in MTL, KML modulates every individual parameter of the base network's kernels as task-conditioned residual perturbations ($\hat{\mathbf{W}}_{\mathcal{T}}^l = \mathbf{W}^l \odot (\mathbf{J} + \mathbf{M}^l(\boldsymbol{\upsilon}_{\mathcal{T}}, \phi))$). Using a factorized three-branch parameter generator reduces generator parameters by ~150× compared to a single MLP while substantially improving cross-mode generalization.
+<img width="960" height="503" alt="Screenshot 2026-12-11 at 10 06 49 PM" src="https://github.com/user-attachments/assets/069afe4c-3b82-432a-996a-b5a304c4c261" />
+
 
 ## Main Results (5-Way Few-Shot Classification)
 
